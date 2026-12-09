@@ -88,7 +88,16 @@ Read this once and the whole experience makes sense:
 Download this repository (ZIP or `git clone`), or grab the source from [Releases](../../releases).
 
 ### 2️⃣ 📦 Getting the runtime bundle
-Download **`E.Box-CAM-runtime.zip`** from the [Releases page](../../releases) and extract it **into the project folder**, so you end up with:
+Download these **four files** from the [Releases page](../../releases) and place them in your **project folder** (next to `RUN.bat`):
+
+- `E.Box-CAM-runtime.tar.xz.001`
+- `E.Box-CAM-runtime.tar.xz.002`
+- `E.Box-CAM-runtime.tar.xz.003`
+- `extract-runtime.bat`
+
+Then double-click **`extract-runtime.bat`** — it automatically combines the three parts and unpacks `python-runtime\` and `ffmpeg-bin\` in place (uses Windows' built-in `tar`; needs Windows 10 1803+ or 11). Verify your downloads against the SHA256 values in `E.Box-CAM-runtime-parts.sha256.txt` if anything looks off.
+
+You then end up with:
 
 ```
 E.Box-CAM\
