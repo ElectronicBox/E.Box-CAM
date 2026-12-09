@@ -1,0 +1,24 @@
+# ── Heavy components: distributed via GitHub Releases, never committed ──
+# (empty placeholder folders ARE committed via .gitkeep so the layout is ready)
+python-runtime/*
+!python-runtime/.gitkeep
+ffmpeg-bin/*
+!ffmpeg-bin/.gitkeep
+models/*
+!models/.gitkeep
+
+# ── Machine-specific caches (auto-regenerated at runtime) ──
+config/pycache/
+config/trt_cache/
+*.engine
+__pycache__/
+*.py[cod]
+
+# ── Local user state (contains personal paths; app regenerates it) ──
+config/switch_states.json
+config/*.tmp
+
+# ── Partial downloads / temp / logs ──
+*.part
+*.tmp
+*.log

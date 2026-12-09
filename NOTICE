@@ -1,0 +1,28 @@
+E.Box Cam
+Copyright (C) 2026 ElectronicBox
+
+Licensed under the GNU Affero General Public License v3 (see LICENSE).
+
+E.Box Cam is a personal, non-commercial effort and is provided WITHOUT
+WARRANTY of any kind, without even the implied warranty of merchantability
+or fitness for a particular purpose. There is no commercial support or SLA.
+
+Key capabilities of this build:
+  - TensorRT execution-provider support with a portable, machine-local
+    engine cache (config\trt_cache) and a first-run build progress dialog
+  - GPU provider auto-probe in the launcher (TensorRT -> CUDA -> CPU)
+  - "Bald Mode" forehead-contour alpha preset
+  - Live face library (folder scanning + thumbnail grid) with animated
+    300 ms source crossfade when switching identities
+  - Refinement controls: sharpness, transparency/opacity, mouth-mask size,
+    detection-size selection, capture-resolution selection
+  - Fully portable bundled Python runtime + FFmpeg (distributed separately
+    via GitHub Releases; not part of this source repository)
+  - UI redesign and busy-state progress dialogs
+
+Third-party models are NOT included in this repository. At first run the
+application downloads:
+  - inswapper_128_fp16.onnx
+  - the buffalo_l InsightFace model pack
+These models are fetched from Hugging Face and remain subject to their own
+licenses and terms of use; they are intended for personal, ethical use only.
